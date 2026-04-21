@@ -1,0 +1,9 @@
+{
+  "name": "iPhone 17 Pro Max Simulator",
+  "description": "A high-fidelity iPhone 17 Pro Max simulation featuring Dynamic Island, Face ID, and a suite of integrated apps with an Immersive UI aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
